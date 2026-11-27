@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Painel de Tarefas",
+    "slug": "painel-tarefas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": { "package": "com.exemplo.paineltarefas" },
+    "ios": { "bundleIdentifier": "com.exemplo.paineltarefas" },
+    "plugins": ["expo-secure-store"]
+  }
+}
